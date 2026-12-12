@@ -13,6 +13,8 @@ License:	Apache 2.0 and TrueCrypt 3.0
 Group:		File tools
 Url:		https://www.veracrypt.fr
 Source0:	https://github.com/veracrypt/VeraCrypt/archive/VeraCrypt-VeraCrypt_%{version}%{?hotfix:-%hotfix}.tar.gz
+# C99 inline emits no standalone CPU_QueryAES or CPU_QuerySHA2.
+Patch0:	veracrypt-1.26.24-arm-cpu-inline.patch
 BuildRequires: wxwidgets-devel
 BuildRequires: makeself
 BuildRequires: nasm
