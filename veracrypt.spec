@@ -20,6 +20,7 @@ BuildRequires: pkgconfig(fuse)
 BuildRequires: pkgconfig(libpcsclite)
 BuildRequires: imagemagick
 BuildRequires: yasm
+BuildRequires: make
 
 
 %description
